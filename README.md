@@ -1,8 +1,8 @@
 # 日和商店
 
-[![日和商店](cover-v15.jpg)](https://github.com/enmogli/minigame-hiyori/raw/refs/heads/main/index.html)
+[![日和商店](cover-v15.jpg)](https://enmogli.github.io/minigame-hiyori/)
 
-[下載遊戲檔案](https://github.com/enmogli/minigame-hiyori/raw/refs/heads/main/index.html) · V15 用餐尖峰
+[立即遊玩](https://enmogli.github.io/minigame-hiyori/) · [下載遊戲檔案](https://github.com/enmogli/minigame-hiyori/raw/refs/heads/main/index.html) · V15 用餐尖峰
 
 在校園、車站和夜市經營便利商店，挑戰午晚餐尖峰！單人、雙人或與 CPU 搭班，看看 120 秒內能拿到幾則好評。
 
